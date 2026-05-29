@@ -1,0 +1,25 @@
+fieldset{
+    color:brown;
+    background-color: black;
+}
+body{
+    background-color: cornflowerblue;
+}
+.product-card{
+    background: white;
+    width:600px;
+    height:200px;
+    margin: 25px;
+    padding: 15px;
+    border-radius: 50px;
+    justify-content: center;
+    box-shadow: 5px 4px 8px gray;
+}
+.product-card img{
+    height:100px;
+    width: 100%;
+    border-radius:20px;
+}
+.products{
+    display: flex;gap: 40px;
+}

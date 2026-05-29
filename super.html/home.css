@@ -1,0 +1,17 @@
+nav a{
+    margin-right: 210px;
+    color: blue;
+}
+fieldset{
+    background-color:black ;
+}
+body{
+    background-image: url("bg.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.friday{
+    color:#300bb4;
+    margin-left: 450px;
+    margin-top: 50px;
+}

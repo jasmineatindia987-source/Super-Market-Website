@@ -1,0 +1,28 @@
+fieldset{
+    color: cornflowerblue;
+    background-color: black;
+    border-radius: 20px;
+    height:15;
+}
+.grocery-card{
+    background: rgb(120, 223, 236);
+    height: 250px;
+    width: 200px;
+    padding: 15px;
+    justify-content: center;
+    border-radius: 50px;
+    box-shadow:  5px 4px 8px gray;
+    margin: 35PX;
+}
+.grocery-card img{
+    width:60%;
+    height:150;
+    border-radius:20px;
+}
+.grocery{
+    display: flex;gap: 40;
+
+}
+body{
+    background-color: rgb(15, 150, 228);
+}

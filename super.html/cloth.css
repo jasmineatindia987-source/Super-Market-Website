@@ -1,0 +1,32 @@
+fieldset{
+    background-color: rgb(5, 5, 5);
+    color:white;
+}
+body{
+    background-color: hsl(19, 97%, 47%);
+}
+.electronic-card{
+    background: rgb(3, 3, 3);
+    color: aliceblue;
+    margin: 35px;
+    padding: 15px;
+    border-radius: 50px;
+    justify-content: center;
+    box-shadow: 5px 4px 8px gray;
+    height: 280px;
+    width:200px;
+}
+.electronic-card img{
+     height:100px;
+    width: 200px;
+    border-radius: 40;
+    flex-wrap:wrap;
+
+}
+.price{
+    color: rgb(253, 249, 249);
+}
+.saturn{
+    display: flex;gap:30px;
+    flex-wrap: wrap;
+}

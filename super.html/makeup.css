@@ -1,0 +1,32 @@
+fieldset{
+    color: rgb(19, 18, 18);
+    background-color: rgb(46, 235, 235);
+    border: radius 50px;
+}
+body{
+    background-color: rgb(120, 238, 238);
+}
+ .grocery-card{
+    background: rgb(74, 224, 217);
+    margin: 35px;
+    padding: 15px;
+    border-radius: 50px;
+    justify-content: center;
+    box-shadow: 5px 4px 8px gray;
+    height: 280px;
+    width:200px;
+}
+.grocery-card img{
+     height:100px;
+    width: 200px;
+    border-radius: 40;
+    flex-wrap:wrap;
+}
+
+.price{
+    color: rgb(0, 0, 0);
+}
+.makeup{
+    display: flex;gap:30px;
+    flex-wrap: wrap;
+}
